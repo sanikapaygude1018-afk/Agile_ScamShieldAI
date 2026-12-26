@@ -9,3 +9,6 @@ Student C
 GitHub
 Agile Board
 Markdown
+### Branching Strategy
+scan
+
