@@ -9,3 +9,5 @@ Student C
 GitHub
 Agile Board
 Markdown
+##Branching strategy
+Dasboard
